@@ -1,0 +1,451 @@
+restaurant_id,restaurant_name,cuisine,zone_id,city,join_date,is_problem_restaurant,avg_prep_time_promised_mins
+R0001,Lunny Group Eatery,American,Z007,Dublin,2023-01-17,True,15
+R0002,McGrenehan-McKenna Grill,Mediterranean,Z003,Dublin,2022-06-02,True,23
+R0003,"Kilhooly, McGinnitty and Manning House",Mediterranean,Z010,Cork,2023-09-08,True,12
+R0004,"Morley, McVeigh and McAlister Grill",Thai,Z010,Cork,2022-10-15,True,20
+R0005,Keoghan-Wade Eatery,Chinese,Z011,Galway,2023-01-08,True,14
+R0006,Kiely-Crampsie Eatery,Thai,Z010,Cork,2025-10-13,True,23
+R0007,"Crawley, MacGurk and Russell Bistro",Mediterranean,Z007,Dublin,2025-09-19,True,19
+R0008,Dorrian Inc Eatery,Italian,Z004,Dublin,2023-03-19,True,15
+R0009,McGettrick Inc Bistro,Mexican,Z009,Cork,2022-11-14,True,13
+R0010,Crinion Inc Diner,Chinese,Z001,Dublin,2022-04-26,True,13
+R0011,McAleavy PLC Diner,Mexican,Z005,Dublin,2022-07-20,True,23
+R0012,"O'Gara, Magennity and Dee House",Italian,Z009,Cork,2024-08-18,True,15
+R0013,Durnin and Sons Grill,Mexican,Z005,Dublin,2025-10-20,True,15
+R0014,Gillen Inc Diner,Thai,Z009,Cork,2025-01-13,True,22
+R0015,Arthurs Group Bistro,Vegetarian,Z010,Cork,2025-04-26,True,12
+R0016,Hanly Inc House,Vegetarian,Z010,Cork,2025-01-11,True,13
+R0017,MacKeown-Somers Eatery,Italian,Z012,Galway,2023-01-07,True,19
+R0018,Reen PLC House,Mexican,Z005,Dublin,2024-12-27,True,20
+R0019,Leddin-Collier Kitchen,Chinese,Z005,Dublin,2023-12-23,True,21
+R0020,"Bandeville, Courcey and Gargan Eatery",Mediterranean,Z009,Cork,2026-01-06,True,24
+R0021,Evans-Togher Kitchen,Italian,Z009,Cork,2024-06-27,True,12
+R0022,Donnell Ltd Grill,Vegetarian,Z007,Dublin,2025-03-15,True,25
+R0023,Gillis LLC Diner,Chinese,Z001,Dublin,2025-03-07,True,23
+R0024,Flaherty Group Kitchen,Mediterranean,Z009,Cork,2024-09-19,False,16
+R0025,"Logue, Melody and Rourke Grill",Chinese,Z011,Galway,2024-09-26,False,16
+R0026,Moy LLC House,Japanese,Z005,Dublin,2025-06-11,False,14
+R0027,"Hourigan, Spillane and Bannon Kitchen",Mexican,Z002,Dublin,2024-10-16,False,18
+R0028,"Keally, Lambe and Fitzmartin Kitchen",Irish,Z002,Dublin,2022-07-12,False,19
+R0029,Reavy LLC House,Chinese,Z007,Dublin,2025-09-28,False,12
+R0030,Mullan Inc Kitchen,Japanese,Z009,Cork,2024-11-12,False,25
+R0031,"Nicholas, Behan and Cronelly Eatery",Chinese,Z009,Cork,2023-07-03,False,15
+R0032,Condron-Keohane Grill,Chinese,Z005,Dublin,2025-01-25,False,25
+R0033,O'Brazil-McCreanor Kitchen,Indian,Z008,Dublin,2025-02-15,False,22
+R0034,McGarrigle-Rigney Kitchen,Indian,Z011,Galway,2023-06-07,False,16
+R0035,MacEgan-Torrens Kitchen,Chinese,Z008,Dublin,2026-02-10,False,25
+R0036,Hennebry PLC Eatery,American,Z008,Dublin,2022-12-07,False,23
+R0037,"McCluskey, Meenaghan and O'Herlihy Kitchen",Mediterranean,Z007,Dublin,2025-08-27,False,19
+R0038,McQuillan-O'Hare House,Japanese,Z005,Dublin,2025-08-12,False,25
+R0039,O'Byrne-Fegan Diner,Mexican,Z009,Cork,2022-10-29,False,20
+R0040,Molloy-Bree Kitchen,Italian,Z012,Galway,2025-08-18,False,16
+R0041,McGuill-Farrissey House,Chinese,Z010,Cork,2023-10-24,False,13
+R0042,Mulroy Ltd House,American,Z003,Dublin,2025-10-02,False,13
+R0043,Gildea and Sons Bistro,American,Z011,Galway,2022-08-23,False,23
+R0044,O'Rafferty-Farry Grill,Chinese,Z011,Galway,2023-04-27,False,17
+R0045,Bowles Group Kitchen,Thai,Z007,Dublin,2023-10-14,False,22
+R0046,Turley-Kissane Grill,Thai,Z005,Dublin,2023-02-26,False,25
+R0047,Richie-Mullooney Bistro,Japanese,Z006,Dublin,2023-12-13,False,14
+R0048,Quillinan Ltd Eatery,Irish,Z009,Cork,2022-07-05,False,12
+R0049,Conmy LLC Grill,Japanese,Z002,Dublin,2024-12-27,False,23
+R0050,"Leech, Elliot and Histon Diner",Mediterranean,Z005,Dublin,2024-04-08,False,20
+R0051,Harrison-Milne House,Japanese,Z005,Dublin,2024-02-29,False,20
+R0052,Finlay-Marron House,Mediterranean,Z001,Dublin,2024-09-12,False,12
+R0053,"Mulhern, Dogherty and Dowey Bistro",Chinese,Z006,Dublin,2024-04-24,False,18
+R0054,McGettrick-Dorgan Diner,Japanese,Z012,Galway,2023-09-12,False,15
+R0055,Combre-Bodkin Bistro,Japanese,Z010,Cork,2023-12-30,False,14
+R0056,Ingoldsby-Hanbury Grill,Irish,Z009,Cork,2025-11-26,False,19
+R0057,"Higgins, MacDowell and O'Sheil Grill",Thai,Z006,Dublin,2025-04-19,False,18
+R0058,"Maye, Magill and Gorevan Bistro",Italian,Z001,Dublin,2025-09-27,False,19
+R0059,Hennessey-Holland Kitchen,Italian,Z005,Dublin,2025-05-26,False,13
+R0060,Quinn PLC Grill,Italian,Z012,Galway,2024-01-31,False,20
+R0061,MacEgan PLC Eatery,Thai,Z012,Galway,2025-08-28,False,12
+R0062,Farragher-MacMorrow Eatery,Vegetarian,Z002,Dublin,2022-08-04,False,12
+R0063,O'Halloran-Keville Kitchen,Thai,Z001,Dublin,2022-07-15,False,22
+R0064,Golden-Kinnon Bistro,Chinese,Z003,Dublin,2025-01-04,False,12
+R0065,Coleman-O'Rooney Diner,Thai,Z002,Dublin,2023-03-24,False,13
+R0066,"Angus, Mackey and McCormick Bistro",Indian,Z003,Dublin,2025-06-11,False,20
+R0067,de Courcey-Fall Grill,Indian,Z003,Dublin,2025-04-14,False,16
+R0068,Price-MacEvoy Kitchen,Vegetarian,Z006,Dublin,2024-08-07,False,25
+R0069,"Griffen, Gilroy and Diver Grill",Vegetarian,Z005,Dublin,2023-06-01,False,12
+R0070,Gorham PLC Kitchen,American,Z005,Dublin,2025-05-06,False,19
+R0071,Jennings-McGivern House,Chinese,Z002,Dublin,2023-11-26,False,23
+R0072,Lord LLC Kitchen,Mexican,Z001,Dublin,2023-01-24,False,25
+R0073,Brennan-Brown Bistro,Mexican,Z008,Dublin,2024-10-11,False,14
+R0074,Cotter-McFadden Grill,Vegetarian,Z001,Dublin,2024-01-24,False,24
+R0075,Niland Ltd Diner,American,Z006,Dublin,2023-09-30,False,19
+R0076,Neligan LLC House,Italian,Z008,Dublin,2022-09-10,False,20
+R0077,O'Daly-Kinney Grill,Italian,Z001,Dublin,2023-01-15,False,25
+R0078,"O'Carolan, Larkin and Flanagan Kitchen",Italian,Z011,Galway,2024-07-12,False,21
+R0079,Blake-Donnell Bistro,Japanese,Z002,Dublin,2022-06-25,False,21
+R0080,Waldron-O'Tierney Bistro,Indian,Z009,Cork,2023-09-11,False,22
+R0081,McGinnitty-Twohig Bistro,American,Z007,Dublin,2022-05-18,False,24
+R0082,MacNeela-McMonagle Diner,American,Z009,Cork,2022-12-18,False,20
+R0083,"Caffrey, Lane and MacNeill Kitchen",Indian,Z004,Dublin,2024-06-13,False,12
+R0084,"Canniffe, Scallan and Clooney Diner",Mexican,Z010,Cork,2025-01-19,False,20
+R0085,"Drohan, Reynell and Comisky Eatery",Italian,Z009,Cork,2025-11-01,False,19
+R0086,Feehan Inc House,Mediterranean,Z009,Cork,2024-04-14,False,13
+R0087,"Hishon, Cuffe and McCurley Grill",Mediterranean,Z010,Cork,2026-01-04,False,16
+R0088,Cowen-Melvin Grill,Thai,Z001,Dublin,2023-08-07,False,17
+R0089,Rattigan Group Bistro,Vegetarian,Z006,Dublin,2024-05-15,False,19
+R0090,"Milne, McMorrow and Fennelly Bistro",Mediterranean,Z001,Dublin,2024-05-19,False,20
+R0091,Hallanan Group Bistro,Indian,Z001,Dublin,2022-11-21,False,25
+R0092,Heneghan-Hosae Diner,Mediterranean,Z011,Galway,2022-07-01,False,23
+R0093,"Whitty, Bray and Clements Bistro",Japanese,Z012,Galway,2024-09-29,False,12
+R0094,"Heggarty, Parker and Carlin Diner",Chinese,Z010,Cork,2022-06-11,False,17
+R0095,Fegan and Sons Diner,Irish,Z008,Dublin,2024-03-14,False,24
+R0096,McKelvey-McMorrow Bistro,Japanese,Z001,Dublin,2022-05-09,False,13
+R0097,Raol-Branaola Diner,Japanese,Z007,Dublin,2024-11-06,False,13
+R0098,"Millea, Twohey and Conneeley Grill",Thai,Z009,Cork,2022-06-08,False,16
+R0099,"Caine, Hamilton and Henry House",Vegetarian,Z006,Dublin,2024-07-07,False,15
+R0100,McCarron Ltd Eatery,Italian,Z004,Dublin,2022-08-03,False,19
+R0101,Ryan-Flavin Eatery,Thai,Z009,Cork,2023-10-21,False,22
+R0102,Swift Inc House,Thai,Z005,Dublin,2025-10-16,False,19
+R0103,"Lambe, Kevane and Weir Diner",Indian,Z001,Dublin,2023-09-19,False,20
+R0104,Finnucane-Groogan Bistro,Indian,Z003,Dublin,2025-03-04,False,16
+R0105,Manahan-Goulden Grill,Mexican,Z001,Dublin,2023-07-15,False,24
+R0106,McLeer-Dineen Kitchen,American,Z003,Dublin,2024-10-10,False,16
+R0107,Brown-Nevin Kitchen,Japanese,Z007,Dublin,2024-08-05,False,21
+R0108,"Scallon, McSheehy and Guiry Kitchen",Japanese,Z006,Dublin,2022-12-27,False,19
+R0109,McKelvey Inc Bistro,Mediterranean,Z012,Galway,2025-02-16,False,14
+R0110,Griffen PLC Diner,Mediterranean,Z009,Cork,2025-02-06,False,14
+R0111,Hargan-Lynch Bistro,Indian,Z001,Dublin,2023-08-31,False,15
+R0112,Hepenstall PLC Grill,Mexican,Z010,Cork,2025-09-11,False,22
+R0113,Harte-Sarsfield House,American,Z004,Dublin,2022-05-16,False,25
+R0114,Harrison and Sons Kitchen,Japanese,Z009,Cork,2025-07-31,False,20
+R0115,Rigney Ltd Diner,Mexican,Z001,Dublin,2023-10-09,False,25
+R0116,O'Donovan-McKing Grill,Mediterranean,Z003,Dublin,2024-08-03,False,23
+R0117,Raleigh Group House,Mediterranean,Z003,Dublin,2024-06-06,False,13
+R0118,Jiles-Cosgrove Diner,American,Z011,Galway,2024-08-23,False,25
+R0119,Burke PLC Grill,Italian,Z007,Dublin,2022-06-22,False,19
+R0120,Kinlan Inc House,Indian,Z012,Galway,2023-06-12,False,22
+R0121,Finnerty-Currie Grill,Mediterranean,Z007,Dublin,2022-06-27,False,18
+R0122,Gleasure Group House,Mexican,Z001,Dublin,2025-02-15,False,18
+R0123,Cormick-Lahey Grill,Indian,Z009,Cork,2023-11-18,False,15
+R0124,Long Inc Kitchen,Mexican,Z001,Dublin,2025-09-22,False,16
+R0125,Elliott-Kerin House,Japanese,Z003,Dublin,2024-01-13,False,12
+R0126,Divenney Ltd Diner,Chinese,Z009,Cork,2025-02-18,False,13
+R0127,"Bryson, O'Shiel and Ganly House",Mexican,Z009,Cork,2022-05-03,False,17
+R0128,Hinney Group House,Mexican,Z008,Dublin,2025-08-13,False,13
+R0129,"White, Kinaghan and Kilgallon House",Italian,Z001,Dublin,2022-05-14,False,14
+R0130,"Patton, Comer and Fehilly Eatery",Mediterranean,Z010,Cork,2023-02-08,False,13
+R0131,McGoff-Bruton Diner,Indian,Z006,Dublin,2022-06-04,False,18
+R0132,O'Hora-Melville Eatery,American,Z009,Cork,2022-12-14,False,20
+R0133,Carrigan Ltd Eatery,Japanese,Z005,Dublin,2022-07-10,False,12
+R0134,Lamont-Paten Eatery,Irish,Z003,Dublin,2023-01-21,False,15
+R0135,Bray-Killoughry Kitchen,American,Z010,Cork,2025-12-22,False,23
+R0136,Hinney Ltd Grill,Indian,Z009,Cork,2023-12-31,False,18
+R0137,Carrigan PLC Eatery,Irish,Z002,Dublin,2025-06-26,False,16
+R0138,Wilson-Quinn Bistro,Thai,Z005,Dublin,2025-04-26,False,25
+R0139,"Casserley, Lawless and McElduff Grill",Irish,Z002,Dublin,2022-08-14,False,21
+R0140,O'Dea-O'Rahilly Bistro,Japanese,Z002,Dublin,2024-05-14,False,13
+R0141,McGauran-Tyrrell Eatery,Irish,Z012,Galway,2024-05-09,False,18
+R0142,McCafferky-McVeigh Eatery,Thai,Z006,Dublin,2022-12-12,False,14
+R0143,McGeehan-O'Keeffe Eatery,Irish,Z010,Cork,2026-01-19,False,13
+R0144,Farell-Reddy Grill,Italian,Z009,Cork,2024-11-14,False,20
+R0145,McCurley-Mulligan Kitchen,Japanese,Z001,Dublin,2022-08-12,False,18
+R0146,Dunphy-Mahoney Eatery,Chinese,Z009,Cork,2025-10-29,False,14
+R0147,"O'Kane, O'Brazil and Thom Grill",Mexican,Z002,Dublin,2025-08-02,False,18
+R0148,Carney LLC Diner,Vegetarian,Z010,Cork,2024-03-22,False,12
+R0149,"Faherty, McAleer and Tiernan Diner",Irish,Z009,Cork,2024-09-15,False,17
+R0150,"Finnerty, Dwane and Hagan Grill",Indian,Z008,Dublin,2025-06-11,False,13
+R0151,Cox-Mohan House,Japanese,Z002,Dublin,2025-08-28,False,25
+R0152,"Toolin, Carleton and Sheeran Grill",Thai,Z010,Cork,2022-09-05,False,22
+R0153,Keeffe PLC House,Japanese,Z008,Dublin,2024-10-30,False,13
+R0154,Hempenstall Ltd Kitchen,American,Z010,Cork,2025-01-01,False,15
+R0155,Quinny-Dickie Kitchen,Italian,Z004,Dublin,2023-07-13,False,19
+R0156,Tubridy-McManus Bistro,Mexican,Z003,Dublin,2024-04-14,False,25
+R0157,Hatton-McCaul Grill,Chinese,Z005,Dublin,2025-02-26,False,18
+R0158,"Deegan, Hehir and O'Casey Bistro",Mediterranean,Z010,Cork,2022-11-17,False,18
+R0159,"Gilsenan, Agnew and Rogers House",Mexican,Z008,Dublin,2025-05-07,False,24
+R0160,Fadden-Conwell House,American,Z004,Dublin,2024-12-11,False,24
+R0161,Howley-McTernan Eatery,Irish,Z002,Dublin,2023-06-11,False,17
+R0162,Tobin Ltd Grill,Vegetarian,Z002,Dublin,2022-08-26,False,13
+R0163,Branaola Inc Bistro,Italian,Z010,Cork,2022-05-26,False,14
+R0164,Hallanan and Sons Eatery,Thai,Z003,Dublin,2025-06-15,False,18
+R0165,"Considine, Conmy and Kearns Diner",Mexican,Z012,Galway,2024-01-07,False,13
+R0166,Montague LLC Grill,Irish,Z005,Dublin,2024-10-25,False,17
+R0167,Lowe LLC Bistro,Mexican,Z011,Galway,2023-10-08,False,19
+R0168,Lynchehaun Group Bistro,Thai,Z007,Dublin,2024-08-27,False,21
+R0169,Carleton-Rails Diner,Thai,Z008,Dublin,2026-01-10,False,20
+R0170,MacInerney-McCauley Bistro,Mediterranean,Z003,Dublin,2022-05-26,False,16
+R0171,"O'Riordan, McHenry and Terry House",American,Z009,Cork,2025-03-26,False,12
+R0172,McCaughey-Raftery Bistro,Thai,Z010,Cork,2026-02-04,False,12
+R0173,Campbell-Quillinan Diner,Mediterranean,Z007,Dublin,2025-03-11,False,17
+R0174,O'Shannon LLC Diner,Vegetarian,Z011,Galway,2024-05-13,False,14
+R0175,Iago Ltd Eatery,Italian,Z011,Galway,2025-06-19,False,24
+R0176,"Cumisky, O'Connell and McGreal Diner",Thai,Z009,Cork,2025-02-25,False,21
+R0177,O'Loughlinn Inc Grill,Japanese,Z010,Cork,2023-07-09,False,21
+R0178,"O'Brien, Harry and Mehigan Grill",American,Z010,Cork,2022-08-24,False,25
+R0179,"Dornan, Brogan and Rose Grill",Chinese,Z002,Dublin,2023-12-26,False,16
+R0180,"Geherty, O'Hanrahan and Kinnane Diner",Japanese,Z011,Galway,2024-12-14,False,14
+R0181,Sweeney-Caulfield Grill,American,Z012,Galway,2023-04-02,False,20
+R0182,Shannon Group Eatery,Italian,Z006,Dublin,2022-12-12,False,19
+R0183,Liddane-Flahive Eatery,Mediterranean,Z003,Dublin,2022-06-07,False,17
+R0184,"Maginn, Moy and Deloughrey Kitchen",Vegetarian,Z001,Dublin,2024-11-30,False,19
+R0185,Green Group Kitchen,Mexican,Z003,Dublin,2024-02-23,False,13
+R0186,McKeever Ltd Bistro,Irish,Z003,Dublin,2025-05-17,False,24
+R0187,McGloin Inc Grill,Mexican,Z003,Dublin,2023-06-10,False,23
+R0188,Maughan Ltd Kitchen,Mediterranean,Z010,Cork,2024-07-08,False,17
+R0189,Hennelly-Nelson Kitchen,Thai,Z008,Dublin,2025-05-19,False,12
+R0190,Davenport and Sons Diner,Mexican,Z004,Dublin,2022-10-25,False,22
+R0191,"Branaola, Murray and Reilly Grill",Vegetarian,Z001,Dublin,2023-09-08,False,13
+R0192,"Mullan, Bourke and Skeahan Kitchen",Indian,Z011,Galway,2025-09-21,False,12
+R0193,Toolan-Deegan Kitchen,Vegetarian,Z005,Dublin,2023-11-20,False,14
+R0194,Lacey Group Diner,American,Z009,Cork,2024-06-01,False,15
+R0195,Conmy-Concannon Grill,Thai,Z010,Cork,2022-08-13,False,12
+R0196,"McCrea, O'Scannell and McPherson House",Indian,Z012,Galway,2024-03-23,False,19
+R0197,Dunphy Inc Eatery,Chinese,Z010,Cork,2022-05-16,False,12
+R0198,Gilliland Ltd Bistro,American,Z010,Cork,2023-01-13,False,18
+R0199,"Torrens, McGettrick and Whelehan House",Indian,Z006,Dublin,2023-04-16,False,18
+R0200,Gillan PLC Bistro,Mediterranean,Z009,Cork,2023-11-12,False,13
+R0201,"Canning, Heslin and Guerin Grill",Indian,Z006,Dublin,2022-11-05,False,24
+R0202,McKing Inc Kitchen,Mediterranean,Z012,Galway,2023-09-15,False,12
+R0203,"Behan, Desmond and Sinan Eatery",Italian,Z006,Dublin,2024-10-31,False,16
+R0204,"Spillane, Barry and Lynch Diner",Chinese,Z001,Dublin,2025-08-28,False,20
+R0205,MacHugh and Sons Kitchen,Mexican,Z011,Galway,2025-07-31,False,16
+R0206,Ginevan Ltd Bistro,Chinese,Z001,Dublin,2024-02-07,False,16
+R0207,Hargan-Dalton Grill,Chinese,Z007,Dublin,2022-12-10,False,20
+R0208,"Tinney, Conroy and Fall Bistro",Chinese,Z010,Cork,2024-11-02,False,15
+R0209,"Fahey, Conneeley and O'Toole House",Chinese,Z004,Dublin,2024-04-01,False,19
+R0210,Flinn and Sons Bistro,Irish,Z001,Dublin,2024-09-07,False,15
+R0211,McDermod-Heggarty Kitchen,Mediterranean,Z009,Cork,2025-06-15,False,18
+R0212,Colhoun-Mulligan House,Japanese,Z008,Dublin,2022-06-12,False,13
+R0213,McMahon-Broderick Diner,Irish,Z001,Dublin,2023-01-07,False,13
+R0214,"McGill, McKing and O'Beirn House",Italian,Z008,Dublin,2024-08-09,False,24
+R0215,Doran Group Eatery,Chinese,Z004,Dublin,2024-08-21,False,19
+R0216,"McTigue, Fielding and Howard Eatery",Chinese,Z002,Dublin,2024-07-30,False,17
+R0217,Reynoldson-Corless House,Thai,Z007,Dublin,2023-12-10,False,13
+R0218,Minogue Inc Kitchen,Mediterranean,Z007,Dublin,2024-06-07,False,19
+R0219,"Fahy, Cannon and McGahey Bistro",Mediterranean,Z009,Cork,2023-05-06,False,22
+R0220,O'Hegarty-McAleenan Grill,Indian,Z008,Dublin,2023-06-12,False,25
+R0221,"Mackesey, MacCann and O'Mahony Kitchen",Japanese,Z012,Galway,2024-03-29,False,20
+R0222,Woulfe-Dunny Grill,Japanese,Z006,Dublin,2024-01-30,False,22
+R0223,Rabbitte LLC House,Chinese,Z007,Dublin,2024-04-28,False,17
+R0224,"Comber, Keally and Kilbane Diner",Indian,Z004,Dublin,2025-11-11,False,17
+R0225,Scullion-Heney Grill,Mexican,Z003,Dublin,2023-06-25,False,16
+R0226,Hosae-Glennon Grill,Thai,Z003,Dublin,2023-08-14,False,13
+R0227,Glynn-Manley Diner,Irish,Z001,Dublin,2024-04-07,False,13
+R0228,Knight-Kermody Eatery,Japanese,Z005,Dublin,2024-07-28,False,18
+R0229,"Gilsenan, Durrihy and Linny Diner",Vegetarian,Z004,Dublin,2023-01-04,False,12
+R0230,"McDaid, Tolin and Wall Grill",Italian,Z006,Dublin,2023-07-06,False,15
+R0231,Sheil-Galligan Grill,Irish,Z007,Dublin,2022-09-24,False,18
+R0232,"Lenihan, Ivers and Hackett House",Vegetarian,Z009,Cork,2024-07-28,False,16
+R0233,"Markham, Gibney and Reynolds Bistro",Chinese,Z009,Cork,2023-09-20,False,14
+R0234,Prendergast-Kilkenny Bistro,Indian,Z012,Galway,2025-11-09,False,16
+R0235,Tansey-McAleenan Diner,Chinese,Z011,Galway,2022-11-04,False,24
+R0236,"Conwell, Keaney and Donnelly House",Irish,Z009,Cork,2025-12-27,False,20
+R0237,"McLeigh, Annsboro and Conlon House",Irish,Z001,Dublin,2023-01-02,False,22
+R0238,Redmond-O'Connell Diner,Mexican,Z003,Dublin,2025-11-12,False,19
+R0239,"Kirby, Sarsfield and Monagle Diner",Irish,Z002,Dublin,2023-01-17,False,13
+R0240,Mulcair Ltd House,American,Z003,Dublin,2026-01-17,False,23
+R0241,"Deery, O'Shiel and Murae Eatery",Irish,Z010,Cork,2023-10-07,False,15
+R0242,Dwyer and Sons Kitchen,Mediterranean,Z008,Dublin,2022-10-02,False,13
+R0243,Capua Inc Grill,Chinese,Z003,Dublin,2023-05-06,False,23
+R0244,"Summerville, Kilbride and Doran Bistro",Indian,Z005,Dublin,2025-04-15,False,19
+R0245,"Moore, Gunn and Cannon Grill",Italian,Z008,Dublin,2025-09-12,False,25
+R0246,"Coll, Beakey and Denning Eatery",Irish,Z011,Galway,2023-07-29,False,24
+R0247,"Kirke, Largan and Mullaly House",Thai,Z012,Galway,2023-03-16,False,13
+R0248,Kiely PLC Diner,Japanese,Z010,Cork,2023-08-21,False,17
+R0249,Feeley Inc Diner,Thai,Z010,Cork,2024-05-27,False,16
+R0250,Haverty-Gaffney Kitchen,Mediterranean,Z010,Cork,2025-05-15,False,20
+R0251,Guinan-Toal Grill,Mexican,Z005,Dublin,2024-08-23,False,12
+R0252,Cruise PLC Kitchen,Mediterranean,Z009,Cork,2025-02-13,False,14
+R0253,Queally-Donoghue Bistro,Indian,Z012,Galway,2022-08-25,False,22
+R0254,Heaffy-Hughes Eatery,Japanese,Z008,Dublin,2024-01-16,False,21
+R0255,Galligan and Sons Grill,Indian,Z002,Dublin,2023-05-09,False,21
+R0256,Hore Ltd Kitchen,American,Z001,Dublin,2023-06-19,False,19
+R0257,"McKay, Nicholls and Hare Kitchen",Japanese,Z010,Cork,2023-03-04,False,22
+R0258,Meaney Ltd Grill,Thai,Z002,Dublin,2023-12-26,False,17
+R0259,McIlroe PLC Diner,Mediterranean,Z006,Dublin,2025-02-27,False,12
+R0260,Tinney LLC Eatery,Chinese,Z007,Dublin,2023-01-25,False,23
+R0261,"Raleigh, Munnelly and Simmonds Grill",Thai,Z001,Dublin,2023-08-05,False,14
+R0262,Richie PLC Diner,Japanese,Z004,Dublin,2024-08-22,False,22
+R0263,Gwynn-McGerr Bistro,Irish,Z012,Galway,2022-11-01,False,25
+R0264,McGoldrick and Sons House,Mexican,Z005,Dublin,2025-04-21,False,20
+R0265,Hassett LLC House,Mexican,Z002,Dublin,2023-08-20,False,21
+R0266,Johnson-Lenaghan Grill,Chinese,Z007,Dublin,2025-09-22,False,19
+R0267,O'Mahoney-Bray House,Chinese,Z010,Cork,2024-11-29,False,15
+R0268,"Hutchison, Conaty and O'Byrne Eatery",Vegetarian,Z012,Galway,2025-01-06,False,25
+R0269,McKeogh PLC Bistro,Mexican,Z009,Cork,2023-08-09,False,15
+R0270,Borland-Rahilly Kitchen,Irish,Z010,Cork,2023-12-15,False,18
+R0271,Moriarty-Cross Bistro,Indian,Z009,Cork,2023-12-16,False,16
+R0272,Hennelly-Kildea Diner,Vegetarian,Z003,Dublin,2023-09-08,False,23
+R0273,Parker-Finan Diner,Indian,Z001,Dublin,2022-12-05,False,24
+R0274,"Sharkey, Stack and Goulden Kitchen",Indian,Z007,Dublin,2025-07-11,False,22
+R0275,McElhattin-Cassin Kitchen,Chinese,Z007,Dublin,2025-03-13,False,24
+R0276,Finn Inc Kitchen,Japanese,Z001,Dublin,2024-08-22,False,20
+R0277,"Claffey, Kane and Counihan Bistro",American,Z003,Dublin,2024-04-17,False,19
+R0278,O'Callaghan-Farren Kitchen,Thai,Z011,Galway,2023-05-28,False,23
+R0279,Knight-Gillespie Kitchen,Mexican,Z012,Galway,2023-02-27,False,18
+R0280,Forbes-Sheridan Eatery,Mexican,Z004,Dublin,2022-07-15,False,24
+R0281,Cleary PLC Kitchen,Chinese,Z011,Galway,2024-10-16,False,23
+R0282,"Gargan, Leddon and Trenor Kitchen",Mediterranean,Z004,Dublin,2024-01-31,False,13
+R0283,Foy-Hoey House,Irish,Z001,Dublin,2022-05-07,False,24
+R0284,Corrigan Inc Bistro,Vegetarian,Z011,Galway,2025-03-30,False,20
+R0285,Gavaghan-Storey Eatery,Mexican,Z005,Dublin,2022-10-03,False,13
+R0286,Walls-McFarland Bistro,Vegetarian,Z011,Galway,2025-01-20,False,21
+R0287,Stokes and Sons Eatery,Italian,Z009,Cork,2023-03-23,False,12
+R0288,MacTiernan and Sons Bistro,Mexican,Z010,Cork,2025-03-21,False,18
+R0289,"Bourke, Roach and Rogers Kitchen",Mexican,Z010,Cork,2025-09-17,False,14
+R0290,Duhy-Forde House,Italian,Z002,Dublin,2022-06-19,False,14
+R0291,Droney and Sons Grill,Thai,Z006,Dublin,2025-08-02,False,25
+R0292,Lacy-O'Haire House,American,Z010,Cork,2023-03-23,False,24
+R0293,Deloughry Ltd Diner,Italian,Z011,Galway,2023-03-26,False,13
+R0294,"Carlin, Conmy and McGoff Kitchen",Italian,Z011,Galway,2022-10-20,False,22
+R0295,O'Gara-Smyth Eatery,Mexican,Z007,Dublin,2025-05-06,False,19
+R0296,"McManus, Twomey and Tinney Grill",Mediterranean,Z005,Dublin,2025-01-24,False,14
+R0297,"O'Kane, Sheeran and McComiskey Kitchen",Vegetarian,Z002,Dublin,2025-04-18,False,23
+R0298,"McShane, Kealey and Silke Bistro",Indian,Z009,Cork,2025-11-15,False,19
+R0299,Rock Group Diner,Japanese,Z009,Cork,2022-10-06,False,18
+R0300,Hallahan Inc Diner,Thai,Z002,Dublin,2024-07-31,False,20
+R0301,Lordan-Devine Diner,Irish,Z003,Dublin,2024-08-06,False,22
+R0302,McGuirl-McGirr House,Vegetarian,Z009,Cork,2023-06-06,False,18
+R0303,MacFall Group Grill,Thai,Z006,Dublin,2023-01-16,False,12
+R0304,Harnett Group Kitchen,Thai,Z011,Galway,2025-04-02,False,19
+R0305,O'Beirn PLC Diner,Indian,Z003,Dublin,2025-04-24,False,18
+R0306,"Dwyer, Lundon and McMurrough Diner",Thai,Z001,Dublin,2023-03-21,False,21
+R0307,Henebry Group Eatery,Mexican,Z007,Dublin,2023-04-02,False,13
+R0308,O'Hussey-O'Hickey Diner,Japanese,Z001,Dublin,2023-09-15,False,19
+R0309,O'Hanrahan and Sons Bistro,Mediterranean,Z006,Dublin,2023-11-16,False,21
+R0310,Iago and Sons House,Chinese,Z006,Dublin,2025-09-20,False,21
+R0311,Liston LLC Diner,Irish,Z007,Dublin,2022-06-26,False,17
+R0312,McKay-Mulqueen House,Irish,Z001,Dublin,2022-07-31,False,20
+R0313,McConnon-Scanlon Grill,Vegetarian,Z001,Dublin,2024-05-24,False,17
+R0314,Patterson Inc Kitchen,Chinese,Z012,Galway,2023-08-19,False,13
+R0315,MacCool PLC Diner,Chinese,Z012,Galway,2022-12-01,False,17
+R0316,Fair Ltd Diner,Vegetarian,Z002,Dublin,2025-01-03,False,25
+R0317,Coll-Breen Grill,Mediterranean,Z012,Galway,2024-03-26,False,25
+R0318,"Sherry, McGauran and Brassil Diner",Japanese,Z010,Cork,2024-01-01,False,13
+R0319,O'Friel-McCafferty Eatery,Chinese,Z010,Cork,2024-08-31,False,20
+R0320,McEvilly-Clare Diner,Italian,Z006,Dublin,2025-05-09,False,24
+R0321,"Donlon, Murrihy and Quillinan Kitchen",Italian,Z009,Cork,2023-12-11,False,16
+R0322,"Cairn, Trenor and Rooney Bistro",Mediterranean,Z009,Cork,2022-07-16,False,20
+R0323,McGonagle LLC Diner,Vegetarian,Z010,Cork,2024-10-24,False,17
+R0324,Kierane-Evans Eatery,Irish,Z011,Galway,2022-10-29,False,22
+R0325,Cullinane PLC Kitchen,Indian,Z001,Dublin,2023-10-02,False,13
+R0326,Hawthorn-Carleton Kitchen,Indian,Z001,Dublin,2022-06-13,False,13
+R0327,Drummond and Sons Eatery,Vegetarian,Z001,Dublin,2023-11-20,False,19
+R0328,Miscell and Sons Bistro,Indian,Z001,Dublin,2023-12-02,False,18
+R0329,"Keehan, Hanna and Agnew Eatery",Mediterranean,Z003,Dublin,2026-01-30,False,14
+R0330,Callanan LLC Grill,Mexican,Z004,Dublin,2025-01-25,False,25
+R0331,Hatton Group Kitchen,Vegetarian,Z003,Dublin,2025-10-16,False,12
+R0332,Reade Inc Kitchen,Irish,Z009,Cork,2022-08-03,False,14
+R0333,McAlunny-McGeehan Bistro,Indian,Z012,Galway,2025-07-17,False,14
+R0334,Wilkinson-Trenor Bistro,Mediterranean,Z004,Dublin,2025-09-09,False,19
+R0335,"Magennis, Macauley and Slattery Eatery",American,Z012,Galway,2022-11-16,False,19
+R0336,"Sheil, Lacey and Hynes Eatery",Chinese,Z010,Cork,2023-02-23,False,16
+R0337,Mulrain Group Diner,Mediterranean,Z007,Dublin,2023-04-29,False,22
+R0338,"Lowry, Richey and McRoarty Diner",American,Z007,Dublin,2022-06-23,False,20
+R0339,"Lowney, Kehoe and Deehan Diner",Mexican,Z005,Dublin,2025-06-10,False,16
+R0340,"Hedigan, Hasty and Johnson Bistro",Mexican,Z002,Dublin,2024-01-23,False,16
+R0341,D'Arcy Ltd Diner,Thai,Z012,Galway,2024-05-11,False,17
+R0342,Melvin-McNicholl House,Mexican,Z010,Cork,2023-11-21,False,20
+R0343,Loughran-Cowen Grill,American,Z004,Dublin,2023-03-18,False,22
+R0344,"Peyton, Conlan and MacEver Bistro",Vegetarian,Z011,Galway,2025-10-31,False,25
+R0345,Mulvey Group Diner,Irish,Z007,Dublin,2025-05-28,False,25
+R0346,Meskill Group Bistro,Vegetarian,Z003,Dublin,2026-01-12,False,12
+R0347,McGarrigle-Dignan Eatery,Irish,Z008,Dublin,2023-06-18,False,12
+R0348,Randles-McMurrough House,Mediterranean,Z003,Dublin,2024-07-15,False,24
+R0349,Mullan-Histon Eatery,Thai,Z009,Cork,2023-05-19,False,22
+R0350,"Flood, Mannix and Finneran Eatery",American,Z007,Dublin,2024-07-28,False,21
+R0351,"McGloin, Craine and Dargan Eatery",Japanese,Z011,Galway,2022-08-06,False,17
+R0352,"Barrnette, Faulkner and Tierney Kitchen",American,Z001,Dublin,2023-12-04,False,17
+R0353,Feely Inc Eatery,Italian,Z005,Dublin,2022-04-15,False,18
+R0354,Byrne and Sons Diner,Indian,Z009,Cork,2023-05-26,False,12
+R0355,McCrann-Croal Diner,Mexican,Z004,Dublin,2022-06-08,False,21
+R0356,Magee-Daniel Kitchen,Irish,Z008,Dublin,2022-06-06,False,14
+R0357,"Crahan, Canniffe and Achison House",Japanese,Z006,Dublin,2025-06-06,False,22
+R0358,Freely Group Eatery,Italian,Z001,Dublin,2025-06-10,False,13
+R0359,Deeny-Kierane Diner,Indian,Z006,Dublin,2024-07-22,False,13
+R0360,"Skelly, Convey and Largey Bistro",Italian,Z009,Cork,2022-10-24,False,16
+R0361,Kenneally-Fielding Bistro,Italian,Z009,Cork,2024-09-30,False,16
+R0362,"Seery, Curley and Renehan Grill",Japanese,Z002,Dublin,2024-08-09,False,14
+R0363,"Lappin, Buttimer and McLeod Diner",Mediterranean,Z004,Dublin,2025-07-19,False,25
+R0364,"Flahive, O'Reardon and O'Cadden Grill",Irish,Z010,Cork,2023-08-28,False,15
+R0365,"MacAloon, Liddy and McPartlon Kitchen",Chinese,Z004,Dublin,2023-11-19,False,22
+R0366,MacClenaghan Ltd Bistro,Mediterranean,Z003,Dublin,2023-07-14,False,18
+R0367,O'Gorman and Sons Bistro,Indian,Z012,Galway,2024-12-23,False,14
+R0368,Courcey Inc House,Thai,Z010,Cork,2024-07-14,False,14
+R0369,Farell Inc Eatery,Japanese,Z001,Dublin,2026-02-09,False,20
+R0370,Farrissey Ltd Bistro,Irish,Z004,Dublin,2022-07-24,False,20
+R0371,MacInnes-Horgan Eatery,Japanese,Z006,Dublin,2025-01-13,False,13
+R0372,Meenaghan-Donagher Bistro,Thai,Z011,Galway,2025-11-05,False,21
+R0373,"Victory, Lunny and Hanley Grill",Japanese,Z008,Dublin,2025-09-18,False,22
+R0374,"Cafferkey, McElduff and Ferriter Bistro",Japanese,Z010,Cork,2023-10-12,False,24
+R0375,Conefrey-Cavanagh Eatery,Mexican,Z009,Cork,2022-05-26,False,24
+R0376,McKernon-Gilligan Diner,Indian,Z002,Dublin,2025-05-25,False,18
+R0377,McNaughton-MacNamee Diner,Mexican,Z005,Dublin,2024-01-02,False,18
+R0378,Montgomery-MacFaull Kitchen,Indian,Z010,Cork,2025-12-15,False,25
+R0379,"Gildea, Barnes and Flavin Diner",Japanese,Z011,Galway,2025-12-09,False,24
+R0380,Cullinane-Quigney Diner,American,Z011,Galway,2025-08-21,False,24
+R0381,Farnon-Carley Diner,Italian,Z002,Dublin,2025-09-02,False,20
+R0382,Scannell PLC Eatery,Irish,Z001,Dublin,2024-03-06,False,21
+R0383,Gubben-Geany House,Italian,Z004,Dublin,2023-11-19,False,13
+R0384,McCusker Ltd House,Thai,Z004,Dublin,2023-08-06,False,21
+R0385,"McGerr, Markham and Andrews House",Japanese,Z012,Galway,2022-09-06,False,23
+R0386,"Growney, Hanncard and Farnan Diner",Italian,Z001,Dublin,2023-07-22,False,23
+R0387,"Rohan, King and Stack Bistro",Mediterranean,Z009,Cork,2023-10-12,False,25
+R0388,"Graham, Mulryan and Canniffe Grill",Thai,Z002,Dublin,2024-01-10,False,14
+R0389,"Traynor, Lehane and Ternan Grill",American,Z009,Cork,2026-02-07,False,16
+R0390,Carroll-Largey House,Japanese,Z011,Galway,2023-07-22,False,22
+R0391,Comber-O'Ryan Bistro,Indian,Z006,Dublin,2025-06-18,False,21
+R0392,O'Hara-Hereward Grill,Thai,Z001,Dublin,2025-10-27,False,25
+R0393,"Heavey, Nunne and Kerrigan Eatery",Indian,Z004,Dublin,2023-06-07,False,13
+R0394,"Campbell, Hennigan and Keating Grill",American,Z006,Dublin,2023-10-18,False,24
+R0395,Spillane and Sons Bistro,Irish,Z003,Dublin,2022-06-08,False,21
+R0396,Hore-McNamara House,Chinese,Z006,Dublin,2022-04-16,False,16
+R0397,Cormick LLC House,Italian,Z010,Cork,2024-05-01,False,15
+R0398,"Minihan, Birmingham and Roberts Kitchen",Vegetarian,Z011,Galway,2025-08-11,False,22
+R0399,"MacAllen, Clarke and Reynell Bistro",Mexican,Z006,Dublin,2026-01-27,False,15
+R0400,Storey Ltd Kitchen,Italian,Z009,Cork,2024-05-25,False,22
+R0401,Hinney Group House,Irish,Z002,Dublin,2024-06-06,False,17
+R0402,Garry-Tormay Kitchen,Thai,Z002,Dublin,2024-10-18,False,22
+R0403,Mullaghan Inc Diner,Mediterranean,Z006,Dublin,2023-07-17,False,24
+R0404,Paul Inc Kitchen,Irish,Z003,Dublin,2022-08-30,False,20
+R0405,"Kelleher, Franklin and Lester Kitchen",Thai,Z002,Dublin,2024-11-09,False,23
+R0406,Fitzpatrick-Mountain Kitchen,Vegetarian,Z003,Dublin,2023-01-23,False,14
+R0407,McDaid Inc Kitchen,Mediterranean,Z007,Dublin,2025-03-19,False,21
+R0408,MacCole-Tohall Kitchen,Japanese,Z008,Dublin,2024-12-06,False,18
+R0409,"Connell, Cormy and Fenton Diner",Chinese,Z010,Cork,2025-08-18,False,14
+R0410,Hosey Inc House,Vegetarian,Z010,Cork,2025-04-07,False,12
+R0411,Gavican-Devaney Diner,American,Z002,Dublin,2025-03-19,False,17
+R0412,Dobbin-Rinn Grill,Italian,Z006,Dublin,2025-03-21,False,12
+R0413,"O'Hickey, Saors and Doherty Kitchen",Indian,Z007,Dublin,2024-02-16,False,23
+R0414,"Kneafsey, Crampsie and McCorry House",Mexican,Z001,Dublin,2025-04-22,False,15
+R0415,Garraghy-McKendry Eatery,American,Z009,Cork,2025-05-17,False,14
+R0416,"Kane, Bohan and Cremin House",Japanese,Z008,Dublin,2026-01-31,False,24
+R0417,Fair LLC Diner,Italian,Z001,Dublin,2022-11-23,False,16
+R0418,"Sugrue, Goodwin and Parker Kitchen",Mediterranean,Z009,Cork,2026-01-30,False,16
+R0419,"McCauley, Bruton and Maxwell Diner",Irish,Z010,Cork,2025-07-21,False,22
+R0420,Dawson-Scanlan Kitchen,Vegetarian,Z009,Cork,2025-04-03,False,15
+R0421,Hara-Fox Diner,Vegetarian,Z001,Dublin,2023-01-04,False,13
+R0422,"Poland, Conmy and Hempenstall Grill",Vegetarian,Z010,Cork,2025-06-25,False,14
+R0423,White-O'Donovan Kitchen,Italian,Z012,Galway,2023-10-07,False,13
+R0424,"McFall, Green and Carleton Grill",Mexican,Z001,Dublin,2022-06-02,False,13
+R0425,Arthurs PLC House,American,Z001,Dublin,2023-08-23,False,13
+R0426,"McGeoghegan, Marry and Millican Grill",Vegetarian,Z009,Cork,2025-02-26,False,17
+R0427,MacGee Group Grill,Indian,Z004,Dublin,2022-08-10,False,22
+R0428,Sheridan PLC Eatery,Chinese,Z012,Galway,2025-03-21,False,20
+R0429,"Dunford, O'Riordan and Reddin Kitchen",Thai,Z001,Dublin,2024-05-27,False,15
+R0430,"Maye, Dirrane and Byrne House",Mediterranean,Z009,Cork,2025-04-18,False,22
+R0431,"MacGinty, Inglis and MacDonnell Eatery",Irish,Z012,Galway,2024-05-04,False,21
+R0432,Liddane-Canavan Kitchen,Irish,Z010,Cork,2025-07-28,False,22
+R0433,Lowe Ltd Diner,Thai,Z001,Dublin,2025-12-23,False,12
+R0434,Kelleher Group Kitchen,Japanese,Z005,Dublin,2026-02-10,False,23
+R0435,Maughan-Mellon Eatery,Chinese,Z010,Cork,2026-01-16,False,12
+R0436,"McDyer, Corless and Richard Diner",Chinese,Z005,Dublin,2023-06-19,False,20
+R0437,McVeagh-Bradden Bistro,Italian,Z010,Cork,2022-05-19,False,13
+R0438,Maclean-Gilgunn Grill,Mexican,Z006,Dublin,2025-01-04,False,13
+R0439,Skally PLC Kitchen,Mediterranean,Z010,Cork,2024-07-30,False,24
+R0440,McDonagh Inc Eatery,American,Z006,Dublin,2022-08-24,False,18
+R0441,Malone-MacGroarty House,Irish,Z007,Dublin,2025-09-08,False,17
+R0442,Hara PLC Bistro,Thai,Z009,Cork,2025-05-08,False,19
+R0443,Cawley LLC Diner,Irish,Z008,Dublin,2023-06-23,False,19
+R0444,"Tinney, Cournane and Tuohey Eatery",Chinese,Z010,Cork,2025-11-13,False,24
+R0445,"Torrens, Lonergan and Wade Grill",Thai,Z006,Dublin,2024-10-20,False,18
+R0446,McQuin Inc Kitchen,Indian,Z010,Cork,2023-06-23,False,24
+R0447,Cullinan-Malley Diner,Vegetarian,Z001,Dublin,2023-04-24,False,17
+R0448,Dunne Inc Bistro,Irish,Z002,Dublin,2022-08-23,False,15
+R0449,"Ashe, Deeley and O'Sweeney House",Vegetarian,Z005,Dublin,2022-06-11,False,25
+R0450,McTeague-Tobin Kitchen,Indian,Z009,Cork,2022-09-09,False,22

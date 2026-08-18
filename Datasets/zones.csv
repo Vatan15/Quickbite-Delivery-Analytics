@@ -1,0 +1,13 @@
+zone_id,zone_name,city,zone_type,is_problem_zone
+Z001,Dublin 1,Dublin,City Centre,True
+Z002,Dublin 2,Dublin,City Centre,True
+Z003,Dublin 7,Dublin,City Centre,True
+Z004,Dublin 4,Dublin,Suburban,False
+Z005,Dublin 6,Dublin,Suburban,False
+Z006,Dublin 8,Dublin,Suburban,False
+Z007,Dublin 14,Dublin,Suburban,False
+Z008,Dublin 15,Dublin,Suburban,False
+Z009,Cork City,Cork,City Centre,False
+Z010,Cork Douglas,Cork,Suburban,False
+Z011,Galway City,Galway,City Centre,False
+Z012,Galway Salthill,Galway,Suburban,False
